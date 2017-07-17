@@ -42,27 +42,26 @@ Register/Log In Screen
 Create username and password
 Main screen with a tab bar on the bottom
 Home screen: feed of all the topics
-Create: a format users fill in to publish
+Drafts: users can create new pages and save drafts and publish them when ready
 Profile: number of contributions, list of contributions, profile picture
 
 
 #### External services
 * [list which APIs or external services will your app use?]
- Youtube API,
- Firebase
+ Hero, RichEditorView, XLPagerTabStrip, Google, Firebase
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
 PostContentCell, ProfileView, 
 * View Controllers
   * [list all view controllers you will need]
-Login View Controller, Create Username View Controller, Create Page View Controller, Main Tab Bar Controller, Profile View Controller
+Login View Controller, Create Username View Controller, Create Draft View Controller, Main Tab Bar Controller, Profile View Controller, Home View Controller, Follow View Controller, List Draft View Controller, Display Draft View Controller
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
 * [list all Parse data models your app will need]
-User, Post, Home
+User, Draft, Post
 [Back to top ^](#)
 
 ---
@@ -79,10 +78,11 @@ Create login flow (follow Makestagram steps 6-9)
  -create UI
  -add in corresponding code
 Read documentation for APIs; figure out how to use them and specifically what to use
+Create tab bar swipe for home page, start on creating draft view controller
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-code elements for app
+finish create draft tab, start on profile page
 #### Week 3
 * [goals for the week]
 code elements
