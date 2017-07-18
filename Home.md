@@ -82,13 +82,14 @@ Create tab bar swipe for home page, start on creating draft view controller
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-finish create draft tab, start on profile page
+finish create draft tab, start on home page
 #### Week 3
 * [goals for the week]
+continue home page and start on profile page
 code elements
 #### Week 4
 * [goals for the week, should be finishing all core features]
-
+finish all core elements, polish
 #### Week 5
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
