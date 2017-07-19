@@ -72,21 +72,21 @@ User, Draft, Add
 #### Week 1
 _planing your app_
 * [goals for the week]
-create skeleton of app
-Create login flow (follow Makestagram steps 6-9)
- -connect with Firebase authentication
- -create UI
- -add in corresponding code
-Read documentation for APIs; figure out how to use them and specifically what to use
-Create tab bar swipe for home page, start on creating draft view controller
+* * create skeleton of app
+* * Create login flow (follow Makestagram steps 6-9)
+* * connect with Firebase authentication
+* * create UI
+* * add in corresponding code
+* * Read documentation for APIs; figure out how to use them and specifically what to use
+* * Create tab bar swipe for home page, start on creating draft view controller
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-create table view that lists draft (similar to notes)
-create view controller where the user fills in a summary of their topic
-create another view controller where the user fills in a form of their additional information such as a documentary
-create a publish feature so that the user can publish their contribution
-end of the week should finish create draft and be able to publish to home 
+* * create table view that lists draft (similar to notes)
+* * create view controller where the user fills in a summary of their topic
+* * create another view controller where the user fills in a form of their additional information such as a documentary
+* * create a publish feature so that the user can publish their contribution
+* * end of the week should finish create draft and be able to publish to home 
 #### Week 3
 * [goals for the week]
 sort between tabs of those the user follows and all content
