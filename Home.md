@@ -52,7 +52,7 @@ Profile: number of contributions, list of contributions, profile picture
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
-PostContentCell, ProfileView, 
+ListDraftTableViewCell, AddCollectionViewCell
 * View Controllers
   * [list all view controllers you will need]
 Login View Controller, Create Username View Controller, Create Draft View Controller, Main Tab Bar Controller, Profile View Controller, Home View Controller, Follow View Controller, List Draft View Controller, Display Draft View Controller
@@ -61,7 +61,7 @@ Login View Controller, Create Username View Controller, Create Draft View Contro
 
 #### Data models
 * [list all Parse data models your app will need]
-User, Draft, Post
+User, Draft, Add
 [Back to top ^](#)
 
 ---
@@ -82,10 +82,15 @@ Create tab bar swipe for home page, start on creating draft view controller
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-finish create draft tab, start on home page
+create table view that lists draft (similar to notes)
+create view controller where the user fills in a summary of their topic
+create another view controller where the user fills in a form of their additional information such as a documentary
+create a publish feature so that the user can publish their contribution
+end of the week should finish create draft and be able to publish to home 
 #### Week 3
 * [goals for the week]
-continue home page and start on profile page
+sort between tabs of those the user follows and all content
+create table view for it
 code elements
 #### Week 4
 * [goals for the week, should be finishing all core features]
