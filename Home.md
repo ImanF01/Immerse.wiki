@@ -89,9 +89,12 @@ _finishing a usable build_
   * end of the week should finish create draft and be able to publish to home 
 #### Week 3
 * [goals for the week]
-sort between tabs of those the user follows and all content
-create table view for it
-code elements
+  * use collection view for delve and follow view controllers in home page
+  * make it a feed that scrolls vertically
+  * when press on post summary appears and when press on down arrow supplemental materials show
+  * make delve feature all posts while follow consists of post only from those the user follows
+  * create basic profile: allow users to follow other users
+
 #### Week 4
 * [goals for the week, should be finishing all core features]
 finish all core elements, polish
